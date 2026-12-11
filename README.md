@@ -4,8 +4,9 @@
 
 A simple DirectShow source filter powered by [libxmp](https://github.com/libxmp/libxmp)
 library for playing MOD/XM/IT/S3M tracker files by a DirectShow based media player
-such as [Windows Media Player](https://apps.microsoft.com/detail/9wzdncrfj3pt)
-or [MPC-HC](https://github.com/clsid2/mpc-hc).
+such as [MPC-HC](https://github.com/clsid2/mpc-hc).
+Note, modern [Windows Media Player](https://apps.microsoft.com/detail/9wzdncrfj3pt) is NOT
+DirectShow based.
 
 ## Installation
 
